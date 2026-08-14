@@ -1,5 +1,7 @@
 # DRISHTI Streamlit Prototype — Additional Dependencies
-# The backend deps (ultralytics, opencv-python, etc.) should already be installed.
-# Only new additions needed for Streamlit:
-
+# Including backend AI/Vision dependencies needed for Streamlit Cloud deployment
 streamlit>=1.35.0
+ultralytics>=8.2.0
+opencv-python-headless>=4.9.0
+numpy>=1.24.0
+scipy>=1.12.0
