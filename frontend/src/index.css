@@ -1,0 +1,54 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    background: #05050a;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+  }
+  ::selection { background: rgba(79,70,229,0.3); color: #fff; }
+  ::-webkit-scrollbar { width: 5px; }
+  ::-webkit-scrollbar-track { background: #05050a; }
+  ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image:
+      linear-gradient(rgba(79,70,229,0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(79,70,229,0.03) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+  .bg-gradient-radial {
+    background: radial-gradient(ellipse at 50% 0%, rgba(79,70,229,0.10) 0%, transparent 60%);
+  }
+  .text-gradient {
+    background: linear-gradient(135deg, #a5b4fc, #6366f1, #4f46e5);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .text-gradient-accent {
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .glow {
+    box-shadow: 0 0 40px rgba(79,70,229,0.10), 0 0 80px rgba(79,70,229,0.05);
+  }
+  .glow-cyan {
+    box-shadow: 0 0 40px rgba(6,182,212,0.08), 0 0 80px rgba(6,182,212,0.04);
+  }
+  .glass {
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .card-gradient {
+    background: linear-gradient(135deg, rgba(15,15,26,0.8), rgba(10,10,20,0.9));
+  }
+}

@@ -1,0 +1,18 @@
+# DRISHTI Backend — Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core AI & Vision
+ultralytics>=8.2.0         # YOLO11 / YOLOv8 (auto-downloads model weights)
+opencv-python>=4.9.0       # Video capture, frame processing, drawing overlays
+numpy>=1.24.0              # Numerical arrays for Kalman filter math
+
+# Web Server & Real-Time Streaming
+fastapi>=0.110.0           # Async web framework with WebSocket support
+uvicorn>=0.27.0            # ASGI server
+websockets>=12.0           # WebSocket protocol support
+
+# Tracking Math
+scipy>=1.12.0              # linear_sum_assignment (Hungarian algorithm for IoU matching)
+
+# Optional: uncomment for Intel Iris Xe / OpenVINO acceleration
+# openvino>=2024.0.0       # Intel's inference engine (2-3x faster on Iris Xe)

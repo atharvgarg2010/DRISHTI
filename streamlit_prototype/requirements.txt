@@ -1,0 +1,5 @@
+# DRISHTI Streamlit Prototype — Additional Dependencies
+# The backend deps (ultralytics, opencv-python, etc.) should already be installed.
+# Only new additions needed for Streamlit:
+
+streamlit>=1.35.0
